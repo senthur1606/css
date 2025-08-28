@@ -1,0 +1,23 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.container{
+    height: 600px;
+    width: 450px;
+    background-color: bisque;
+    border: 3px solid black;
+
+    display: flex;
+    /* flex-direction: column;  */
+    /* flex-direction: column-reverse; */
+    /* flex-direction: row-reverse;  */
+
+    /* justify-content: center; */
+    align-items: center;
+    gap: 20px;
+
+    /* justify-content: space-around; */
+}

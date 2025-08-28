@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    height: 200px;
+    background-color: coral;
+}
+
+header>h1{
+    text-align: center;
+    color: white;
+    text-shadow: 0px 2px 3px black;
+    letter-spacing: 1.3px;
+}
+
+main{
+    height: 300px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: bisque;
+}
+
+main> .card1{
+    border-radius: 10px;
+    height: 200px;
+    width: 300px;
+    background-color: brown;
+}
+
+main> .card2{
+    border-radius: 10px;
+    height: 200px;
+    width: 300px;
+    background-color: brown;
+    
+}
+
+.card1>img, .card2>img, .card3>img{
+    height: 100px;
+    width: 150px;
+    display: flex;
+    margin: auto;
+    padding-top: 10px;
+    object-fit: cover;
+
+}
+
+.card1>h2, .card2>h2, .card3>h2{
+    text-align: center;
+    color: white;
+    text-shadow: 0px 2px 3px black;
+    letter-spacing: 1.3px;
+}
+
+.card1>p, .card2>p, .card3>p{
+    text-align: center;
+    color: white;
+    padding: 0 10px;
+}
+main> .card3{
+    border-radius: 10px;
+    height: 200px;
+    width: 300px;
+    background-color: brown;
+}
+@media(max-width:499px){
+    header{
+        background-color: lightblue;
+    }
+
+}
+
+@media(min-width:500px) and (max-width:700px){
+    header{
+        background-color: lightgreen;
+    }
+
+}
+
+@media(max-width:900px){
+  main{
+    flex-direction: column;
+    height: 700px;
+  }
+
+  header>h1{
+    text-align: center;
+    font-size: 40px;
+    color: white;
+    text-shadow: 0px 2px 3px black;
+  }
+
+}

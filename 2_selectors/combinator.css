@@ -1,0 +1,30 @@
+nav{
+    background-color: beige;
+}
+
+.outer{
+    background-color: blue;
+    height: 400px;
+    width: 500px;
+    
+}
+
+.inner{
+    background-color: silver;
+    height: 250px;
+    width: 300px;
+}
+
+.outer>h2{
+    color: white;
+}
+
+/* Direct child selector */
+nav>h2{
+    color: rgb(227, 24, 24);
+}
+
+/* Descendant selector */
+.outer h1{
+    color: rgb(29, 154, 85);
+}

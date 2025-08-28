@@ -1,0 +1,79 @@
+header>button{
+        background-color: gray;
+        color: white;
+        font-weight: bold;
+        font-size: 10px;
+}
+
+header>button:hover{
+        background-color: black;
+        color: yellow;
+}
+
+header>button:active{
+        background-color:wheat;
+        color: black;
+}
+
+header>ol>li:nth-child(2){
+        color: red;
+}
+
+header>ol>li:nth-child(2n+1){
+        background-color: blue;
+}
+
+main{
+        background-color: aqua;
+}
+
+main>h1{
+        text-align: center;
+        text-transform: capitalize;
+        letter-spacing: 2px;
+        color: rgb(210, 171, 139);
+        text-shadow: 2px -2px 1px rgb(9, 9, 9);
+        text-decoration: underline;
+        text-decoration-style: wavy;
+}
+
+main>p{
+        font-size: 19px;
+        text-indent: 60px;
+}
+
+main>p::first-letter{
+        font-size: 30px;
+        color: brown;
+}
+
+main>p::first-line{
+        font-style: italic;
+        font-weight: bold;
+}
+
+main>h1::after{
+        content: "***";
+        color: green;
+}
+
+main>h1::before{
+        content: "###";
+        color: blue;
+}
+
+main>p::selection{
+        background-color: gray;
+}
+
+main>ul>li::marker{
+        color: blue;
+}
+
+main>ul>li:nth-child(2n)::marker{
+        color: red;
+}
+
+input[type="text"]{
+        background-color: aquamarine;
+}

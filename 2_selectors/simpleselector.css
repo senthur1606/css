@@ -1,0 +1,24 @@
+/* Tagname selector */
+nav{
+    background-color: aqua;
+}
+
+/* ID selector */
+#logo{
+    color: red;
+}
+
+/* class selector */
+.para{
+    background-color: blue;
+}
+
+/* universal selector */
+*{
+    font-style: italic;
+}
+
+/* group selector */
+h3,h4,#para4{
+    background-color: yellow;
+}
